@@ -1,0 +1,10 @@
+.venv/
+venv/
+build/
+dist/
+__pycache__/
+*.pyc
+.vscode/
+.DS_Store
+Thumbs.db
+GestureTransfer-App/
